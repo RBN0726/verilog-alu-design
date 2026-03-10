@@ -1,0 +1,80 @@
+$date
+	Tue Mar 10 16:04:25 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module testbench $end
+$var wire 1 ! zero $end
+$var wire 4 " result [3:0] $end
+$var wire 1 # overflow $end
+$var wire 1 $ carry $end
+$var reg 4 % A [3:0] $end
+$var reg 4 & B [3:0] $end
+$var reg 3 ' opcode [2:0] $end
+$scope module uut $end
+$var wire 4 ( A [3:0] $end
+$var wire 4 ) B [3:0] $end
+$var wire 3 * opcode [2:0] $end
+$var reg 1 $ carry $end
+$var reg 1 # overflow $end
+$var reg 4 + result [3:0] $end
+$var reg 5 , temp [4:0] $end
+$var reg 1 ! zero $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1000 ,
+b1000 +
+b0 *
+b11 )
+b101 (
+b0 '
+b11 &
+b101 %
+0$
+1#
+b1000 "
+0!
+$end
+#10
+b10 "
+b10 +
+b10 ,
+0#
+b1 '
+b1 *
+#20
+b1 "
+b1 +
+b10 '
+b10 *
+#30
+b111 "
+b111 +
+b11 '
+b11 *
+#40
+b110 "
+b110 +
+b100 '
+b100 *
+#50
+b1010 "
+b1010 +
+b101 '
+b101 *
+#60
+b10 "
+b10 +
+b110 '
+b110 *
+#70
